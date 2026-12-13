@@ -1,0 +1,11 @@
+{
+  "name": "202608191745282552.pdf",
+  "file_id": null,
+  "source": {
+    "path": "input/pdfs/2026-08/202608191745282552.pdf",
+    "sha256": "5b500cdd831326467ed81451cf70ec148944c1f3e9b3d2283d2ee693030eff73",
+    "sha1": "MBOQ75UNV2MBFHOV3OPSB6X5MHFRWDGF"
+  },
+  "status": "skipped",
+  "reason": "62 pages, over max_pages 20"
+}

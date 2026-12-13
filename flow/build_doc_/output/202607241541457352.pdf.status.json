@@ -1,0 +1,11 @@
+{
+  "name": "202607241541457352.pdf",
+  "file_id": null,
+  "source": {
+    "path": "input/pdfs/2026-07/202607241541457352.pdf",
+    "sha256": "e3718a6d6bf62034f1b87f6db9bf9e2630e9304827b93dc0171f5b23fe916f41",
+    "sha1": "2VHTMXNZALXYWWFRHHUSVO7E5Y5MBHCG"
+  },
+  "status": "skipped",
+  "reason": "41 pages, over max_pages 20"
+}
