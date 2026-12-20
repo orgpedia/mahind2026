@@ -2,7 +2,7 @@
  "dept": "mahind2026",
  "grs": 64,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 64,
   "to_read": 64,
@@ -107,10 +107,10 @@
    "from 2020": 0.0
   },
   "no signature section": {
-   "all": 1.6,
+   "all": 0.0,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 1.6
+   "from 2020": 0.0
   },
   "a section found without its heading": {
    "all": 4.7,
@@ -344,13 +344,13 @@
   },
   "no signature section": {
    "all": [
-    1,
+    0,
     64
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    1,
+    0,
     64
    ]
   },
@@ -497,6 +497,13 @@
    "share": 6.2,
    "grs": 4
   },
+  "core:personal_review": {
+   "step": "personal",
+   "severity": "warning",
+   "issues": 5,
+   "share": 7.8,
+   "grs": 5
+  },
   "core:marker_sequence": {
    "step": "role_check",
    "severity": "warning",
@@ -566,6 +573,13 @@
    "issues": 10,
    "share": 1.6,
    "grs": 1
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 2,
+   "share": 3.1,
+   "grs": 2
   },
   "core:lines_run_together": {
    "step": "block_check",
